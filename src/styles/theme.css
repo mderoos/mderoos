@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Scrollbar ─────────────────────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #111111;
+}
+::-webkit-scrollbar-thumb {
+  background: #b44fff88;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b44fff;
+}
+
+/* ── Selection ─────────────────────────────────────────────────────────────── */
+::selection {
+  background: #b44fff44;
+  color: #e0e0e0;
+}
+
+/* ── Base reset ────────────────────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #0d0d0d;
+  color: #e0e0e0;
+  font-family: "Inter", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Utility: neon text glow ───────────────────────────────────────────────── */
+.neon-text-purple {
+  text-shadow: 0 0 8px #b44fff, 0 0 20px #b44fff80;
+}
+.neon-text-cyan {
+  text-shadow: 0 0 8px #00e5ff, 0 0 20px #00e5ff80;
+}
+
+/* ── Utility: neon border glow ─────────────────────────────────────────────── */
+.neon-border-purple {
+  box-shadow: 0 0 0 1px #b44fff, 0 0 12px #b44fff40;
+}
+
+/* ── Cover image placeholder ────────────────────────────────────────────────── */
+.cover-placeholder {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+}

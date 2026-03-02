@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Tauri Rust build artifacts
+src-tauri/target/
+
+# Generated Tauri schemas (re-created on each build)
+src-tauri/gen/
+
+# Runtime data (covers, database, user config — not part of source)
+data/
+config.json
+
+# Logs & temp
+*.log
+*.tmp
+
+# Editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

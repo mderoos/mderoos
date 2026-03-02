@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "Default capability for EmuDash — grants access to core IPC and asset loading",
+  "windows": ["main"],
+  "permissions": ["core:default", "core:app:default", "core:window:default"]
+}
