@@ -30,3 +30,4 @@ Thumbs.db
 state.json
 state.json.tmp
 __pycache__/
+cve-radar/app/feed.json*
