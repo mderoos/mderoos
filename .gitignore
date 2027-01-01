@@ -25,9 +25,3 @@ config.json
 *.swp
 .DS_Store
 Thumbs.db
-
-# CVE radar
-state.json
-state.json.tmp
-__pycache__/
-cve-radar/app/feed.json*
